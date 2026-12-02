@@ -1,23 +1,68 @@
+# Exercise 11. Decomposition into Parallel and Perpendicular Components
+
 ## Question
 
-Decompose $u=(3,4)$ into components parallel and perpendicular to $v=(1,2)$, perform both requested checks, and explain why they are independent.
+Decompose $u = (3, 4)$ into parallel and perpendicular components relative to $v = (1, 2)$. Check that
+
+$$
+u = u_{\parallel} + u_{\perp}, \qquad u_{\perp} \cdot v = 0
+$$
+
+Explain why these two checks are independent verifications.
 
 ## Solution
 
-The parallel component is the projection:
+### 1. Computing the Parallel Component $u_{\parallel}$
 
-$$u_{\parallel}=\frac{u\cdot v}{v\cdot v}v=\frac{11}{5}(1,2)=\left(\frac{11}{5},\frac{22}{5}\right).$$
+The parallel component of $u = (3, 4)$ along $v = (1, 2)$ is the orthogonal projection of $u$ onto $v$:
 
-Subtracting it from $u$ gives
+$$
+u_{\parallel} = \mathrm{proj}_v\,u = \frac{u \cdot v}{v \cdot v} v
+$$
 
-$$u_{\perp}=u-u_{\parallel}=\left(\frac45,-\frac25\right).$$
+Evaluating the dot products $u \cdot v$ and $v \cdot v$:
 
-The reconstruction check is
+$$
+u \cdot v = 3 \cdot 1 + 4 \cdot 2 = 3 + 8 = 11
+$$
 
-$$u_{\parallel}+u_{\perp}=\left(\frac{15}{5},\frac{20}{5}\right)=(3,4)=u,$$
+$$
+v \cdot v = 1^2 + 2^2 = 1 + 4 = 5
+$$
 
-while the orthogonality check is
+Substituting these values into the projection formula gives
 
-$$u_{\perp}\cdot v=\frac45-\frac45=0.$$
+$$
+u_{\parallel} = \frac{11}{5}(1, 2) = \left(\frac{11}{5},\; \frac{22}{5}\right)
+$$
 
-Reconstruction checks that no component of $u$ was lost; the dot product separately checks that the residual has the required perpendicular direction. Either condition alone would not establish both facts.
+### 2. Computing the Perpendicular Component $u_{\perp}$
+
+Subtracting $u_{\parallel}$ from $u$ yields the perpendicular component:
+
+$$
+u_{\perp} = u - u_{\parallel} = (3, 4) - \left(\frac{11}{5},\; \frac{22}{5}\right) = \left(\frac{15}{5} - \frac{11}{5},\; \frac{20}{5} - \frac{22}{5}\right) = \left(\frac{4}{5},\; -\frac{2}{5}\right)
+$$
+
+### 3. Verifying $u = u_{\parallel} + u_{\perp}$ and $u_{\perp} \cdot v = 0$
+
+**First check ($u = u_{\parallel} + u_{\perp}$):**
+
+$$
+u_{\parallel} + u_{\perp} = \left(\frac{11}{5},\; \frac{22}{5}\right) + \left(\frac{4}{5},\; -\frac{2}{5}\right) = \left(\frac{15}{5},\; \frac{20}{5}\right) = (3, 4) = u
+$$
+
+**Second check ($u_{\perp} \cdot v = 0$):**
+
+$$
+u_{\perp} \cdot v = \frac{4}{5} \cdot 1 + \left(-\frac{2}{5}\right) \cdot 2 = \frac{4}{5} - \frac{4}{5} = 0
+$$
+
+### 4. Why These Two Checks Are Independent Verifications
+
+Each condition tests a distinct requirement of an orthogonal decomposition, and neither condition implies the other:
+
+* **Reconstruction ($u = u_{\parallel} + u_{\perp}$):** Verifies that no part of $u$ was lost or distorted when splitting it into two pieces—that is, the two components actually sum back to the original vector $u$. For instance, taking $u_{\parallel} = (1, 2)$ and $u_{\perp} = (2, 2)$ satisfies $u_{\parallel} + u_{\perp} = (3, 4)$, yet $u_{\perp}$ is not perpendicular to $v$.
+* **Orthogonality ($u_{\perp} \cdot v = 0$):** Verifies that all of the component of $u$ along the direction of $v$ was properly removed from $u_{\perp}$ (so the projection coefficient $\frac{u \cdot v}{v \cdot v}$ was computed without error). For instance, $u_{\perp} = (2, -1)$ satisfies $u_{\perp} \cdot v = 0$, yet it has the wrong scale and would not sum with $u_{\parallel}$ to give $u$.
+
+Together, both checks guarantee that $u_{\parallel}$ and $u_{\perp}$ form the unique orthogonal decomposition of $u$ relative to $v$.
