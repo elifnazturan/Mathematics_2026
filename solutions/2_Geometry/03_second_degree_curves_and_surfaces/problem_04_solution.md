@@ -4,9 +4,7 @@
 
 For
 
-$$
-y^2 = 12x,
-$$
+$$y^2 = 12x,$$
 
 identify the vertex, axis of symmetry, and opening direction. Find points on the parabola for $x = 3$ and use them to make a sketch.
 
@@ -16,9 +14,7 @@ identify the vertex, axis of symmetry, and opening direction. Find points on the
 
 Comparing the given equation $y^2 = 12x$ with the canonical form of a horizontal parabola
 
-$$
-y^2 = 4px,
-$$
+$$y^2 = 4px,$$
 
 we identify $4p = 12$, which gives the focal parameter $p = 3$:
 
@@ -30,39 +26,34 @@ we identify $4p = 12$, which gives the focal parameter $p = 3$:
 
 Substituting $x = 3$ into $y^2 = 12x$ yields
 
-$$
-y^2 = 12 \cdot 3 = 36
-$$
+$$y^2 = 12 \cdot 3 = 36$$
 
 Taking square roots gives two symmetric values of $y$:
 
-$$
-y = \pm \sqrt{36} = \pm 6
-$$
+$$y = \pm \sqrt{36} = \pm 6$$
 
 Thus, the two points on the parabola with $x = 3$ are
 
-$$
-P_1 = (3, 6) \qquad \text{and} \qquad P_2 = (3, -6)
-$$
+$$P_1 = (3, 6) \qquad \text{and} \qquad P_2 = (3, -6)$$
 
 *(Note: Since $p = 3$, these two points are the endpoints of the latus rectum passing through the focus $F = (3, 0)$.)*
 
 ### 3. Sketch of the Parabola
 
-Using the vertex $(0, 0)$ and the symmetric points $(3, 6)$ and $(3, -6)$, the parabola $y^2 = 12x$ is sketched below:
+The parabola has its vertex at the exact origin $(0, 0)$, opens symmetrically to the right about the $x$-axis ($y = 0$), and passes through $(3, 6)$ and $(3, -6)$:
 
-              y
-              ^
-           6 -+----------- * (3, 6)
-              |         /
-              |       /
-              |     /
-              |   /
-      --------+--*--------+--------> x
-              | (0,0)     3
-              |   \
-              |     \
-              |       \
-              |         \
-          -6 -+----------- * (3, -6)
+```text
+               y
+               ^
+            6 -+----------- * (3, 6)
+               |         .'
+               |       .'
+               |     .'
+               |   .'
+    -----------*--+--------+--------> x
+            (0,0) |        3
+               |   '.
+               |     '.
+               |       '.
+               |         '.
+           -6 -+----------- * (3, -6)
