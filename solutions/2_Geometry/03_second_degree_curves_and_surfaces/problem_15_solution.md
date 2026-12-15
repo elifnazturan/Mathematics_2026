@@ -67,14 +67,19 @@ $$
 
 #### Sketch
 
-                  y
-                  ^
-                  |       * (1, 0)
-                  |     /   \
-          --------+----*-----(1,-2)----*------> x
-         -2       |    \   /         4
-                  |       * (1, -4)
-                  |
+The ellipse is centered at $(1, -2)$, so its top co-vertex $(1, 0)$ is tangent to the $x$-axis ($y = 0$), its bottom co-vertex is at $(1, -4)$, and its horizontal vertices are at $(-2, -2)$ and $(4, -2)$:
+
+                   y
+                   ^
+                   |    (1,0)
+    ---------------+------*----------------> x
+                (0,0) .-'   '-.
+                   .-'         '-.
+         (-2,-2)  *     (1,-2)    *  (4,-2)
+                   '-.         .-'
+                   |  '-.   .-'
+                   |      *
+                   |    (1,-4)
 
 ---
 
@@ -114,18 +119,19 @@ In the $xz$-plane, this is **two intersecting straight lines** through the origi
 #### Surface Identification and Sketch
 
 * **Surface type:** **Elliptic cone** with vertex at the origin $(0, 0, 0)$ and axis along the $z$-axis, having elliptical cross-sections whose $y$-semi-axis is twice their $x$-semi-axis.
-* **Sketch:**
+* **Sketch:** At any nonzero height $z = c$, the horizontal cross-section is an ellipse stretched twice as wide along the $y$-direction (semi-axis $|c|$) as along the $x$-direction (semi-axis $|c|/2$):
 
-                  z
-                  ^
-            *     |     *
-             \    |    /
-              \   |   /
-               \  |  /
-        --------\ * /--------> y
-                 \ /
-                  *  (0,0,0)
-                 / \
-                /   \
-               *     *
-              /       \
+                       z
+                       ^
+                 .-----*-----.   (ellipse at z = c > 0: y-semi-axis = 2 * x-semi-axis)
+                * \    |    / *
+                 '-\---*---/-'
+                    \  |  /
+                     \ | /
+        -------------- * --------------> y
+                     / | \  (0,0,0)
+                    /  |  \
+                 .-/---*---\-.
+                * /    |    \ *
+                 '-----*-----'   (ellipse at z = -c < 0: y-semi-axis = 2 * x-semi-axis)
+                       |
