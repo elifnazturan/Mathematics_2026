@@ -14,63 +14,63 @@ find the semiaxis lengths, the intercepts with the coordinate axes, and make a s
 
 ### 1. Semiaxis Lengths
 
-The equation is in the canonical form of an ellipse centered at the origin $(0, 0)$:
+Comparing the given equation with the canonical form of an ellipse centered at the origin
 
 $$
-\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1
+\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1,
 $$
 
-Comparing denominators gives
+we identify $a^2 = 25$ and $b^2 = 9$:
+
+* **Horizontal semiaxis length (along the $x$-axis):**
 
 $$
-a^2 = 25 \implies a = \sqrt{25} = 5
+a = \sqrt{25} = 5
 $$
 
-$$
-b^2 = 9 \implies b = \sqrt{9} = 3
-$$
+* **Vertical semiaxis length (along the $y$-axis):**
 
-Thus, the semiaxis lengths are $a = 5$ (along the $x$-axis) and $b = 3$ (along the $y$-axis).
+$$
+b = \sqrt{9} = 3
+$$
 
 ### 2. Intercepts with the Coordinate Axes
 
-* **$x$-intercepts (setting $y = 0$):**
+* **Intercepts with the $x$-axis ($y = 0$):**
 
 $$
 \frac{x^2}{25} + \frac{0^2}{9} = 1 \implies x^2 = 25 \implies x = \pm 5
 $$
 
-The $x$-intercepts (vertices) are $(5, 0)$ and $(-5, 0)$.
+Thus, the $x$-intercepts are $(-5, 0)$ and $(5, 0)$.
 
-* **$y$-intercepts (setting $x = 0$):**
+* **Intercepts with the $y$-axis ($x = 0$):**
 
 $$
 \frac{0^2}{25} + \frac{y^2}{9} = 1 \implies y^2 = 9 \implies y = \pm 3
 $$
 
-The $y$-intercepts (co-vertices) are $(0, 3)$ and $(0, -3)$.
+Thus, the $y$-intercepts are $(0, 3)$ and $(0, -3)$.
 
 ### 3. Sketch of the Ellipse
 
-              y
-              ^
-          3 --+------ * ------
-              |    /     \
-              |  *         *
-    ----------+-------+-------+----------> x
-             -5       0       5
-              |  *         *
-              |    \     /
-         -3 --+------ * ------
+Centered at the origin $(0, 0)$ with vertices $(\pm 5, 0)$ on the $x$-axis and $(0, \pm 3)$ on the $y$-axis:
 
-### 4. Direction of Greater Stretch and How It Appears in the Equation
+                      y
+                      ^
+                    (0,3)
+               .------*------.
+            .-'       |       '-.
+           /          |          \
+      ----*-----------+-----------*----> x
+       (-5,0)       (0,0)       (5,0)
+           \          |          /
+            '-.       |       .-'
+               '------*------'
+                   (0,-3)
 
-The ellipse is more stretched **horizontally along the $x$-axis**.
+### 4. Along Which Axis the Ellipse Is More Stretched
 
-This is visible directly in the equation by comparing the denominators under $x^2$ and $y^2$:
+The ellipse is **more stretched along the horizontal $x$-axis** than along the vertical $y$-axis (its total width along $x$ is $2a = 10$, whereas its total height along $y$ is $2b = 6$).
 
-$$
-25 > 9 \implies a = 5 > b = 3
-$$
-
-Because $x^2$ is divided by the larger number ($25$), $x$ can reach $\pm 5$ when $y = 0$, whereas $y$ only reaches $\pm 3$ when $x = 0$. Hence the horizontal semi-major axis ($5$) is longer than the vertical semi-minor axis ($3$).
+**How this is visible in the equation:** In the canonical equation $\frac{x^2}{25} + \frac{y^2}{9} = 1$, the denominator under $x^2$ ($25$) is larger than the denominator under $y^2$ ($9$). Because each denominator represents the square of the corresponding semiaxis length ($a^2 = 25 > 9 = b^2$), a larger denominator beneath $x^2$ directly indicates a larger radius along the $x$-direction ($a = 5 > 3 = b$).
