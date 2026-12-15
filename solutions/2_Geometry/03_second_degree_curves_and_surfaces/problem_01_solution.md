@@ -35,16 +35,18 @@ For each one, identify the most important features and make a sketch. Explain wh
   * **Symmetry:** Symmetric about the $x$-axis, the $y$-axis, and the origin.
 * **Sketch:**
 
-              y
-              ^
-           3 -+--- * ---
-              |  /   \
-              | *     *
-      --------+----+----+--------> x
-             -3    0    3
-              | *     *
-              |  \   /
-          -3 -+--- * ---
+                   y
+                   ^
+                 (0,3)
+               .---*---.
+             .'    |    '.
+            /      |      \
+      -----*-------+-------*-----> x
+        (-3,0)   (0,0)   (3,0)
+            \      |      /
+             '.    |    .'
+               '---*---'
+                (0,-3)
 
 ---
 
@@ -60,16 +62,18 @@ For each one, identify the most important features and make a sketch. Explain wh
   * **Eccentricity:** $e = \frac{c}{a} = \frac{\sqrt{7}}{4}$
 * **Sketch:**
 
-                y
-                ^
-            3 --+----- * -----
-                |   /     \
-                | *         *
-      ----------+------+------+----------> x
-               -4      0      4
-                | *         *
-                |   \     /
-           -3 --+----- * -----
+                     y
+                     ^
+                   (0,3)
+               .-----*-----.
+            .-'      |      '-.
+           /         |         \
+      ----*----------+----------*----> x
+       (-4,0)      (0,0)      (4,0)
+           \         |         /
+            '-.      |      .-'
+               '-----*-----'
+                  (0,-3)
 
 ---
 
@@ -85,15 +89,17 @@ For each one, identify the most important features and make a sketch. Explain wh
   * **Axis of symmetry:** The $x$-axis ($y = 0$), with domain $x \ge 0$
 * **Sketch:**
 
-              y
-              ^      * (2, 4)
-              |    /
-              |  /
-      --------+-*---+--------> x
-              | 0   2 (Focus)
-              |  \
-              |    \
-              |      * (2, -4)
+                 y
+                 ^        * (2, 4)
+                 |      .'
+                 |    .'
+                 |  .'
+      -----------*-+------+--------> x
+              (0,0)|    (2,0)
+                 |  '.
+                 |    '.
+                 |      '.
+                 |        * (2, -4)
 
 ---
 
@@ -110,13 +116,14 @@ For each one, identify the most important features and make a sketch. Explain wh
   * **Eccentricity:** $e = \frac{c}{a} = \frac{\sqrt{13}}{3}$
 * **Sketch:**
 
-                y
-                ^
-            \   |   /
-             \  |  /
-            * \ | / *
-      ------+--\-/--+--------> x
-           -3   0   3
-            * / | \ *
-             /  |  \
-            /   |   \
+                     y
+         '.          ^          .'
+           '.        |        .'
+             \       |       /
+              |      |      |
+      --------*------+------*--------> x
+           (-3,0)  (0,0)  (3,0)
+              |      |      |
+             /       |       \
+           .'        |        '.
+         .'          |          '.
