@@ -2,48 +2,58 @@
 
 ## Question
 
-Analyze the left- and right-hand limits of
+Analyze the left-hand and right-hand limits of
 
 $$f(x) = \frac{1}{x - 2}$$
 
-as $x \to 2$. Does the two-sided limit exist? Interpret the result on a sketch of the graph and identify the vertical asymptote.
+as $x \to 2$. Does the two-sided limit exist? Comment on the result using a sketch of the graph and identify the vertical asymptote.
 
 ## Solution
 
-### 1. Left-Hand and Right-Hand Limits as $x \to 2$
+### 1. Left-Hand Limit as $x \to 2^-$
 
-* **Left-hand limit ($x \to 2^-$):** As $x$ approaches $2$ from the left ($x < 2$), the denominator $x - 2$ approaches $0$ through negative values ($x - 2 < 0$). Since the numerator is fixed at $+1$, the fraction $\frac{1}{x - 2}$ becomes negative and grows without bound in magnitude:
+When $x$ approaches $2$ from the left ($x < 2$), the denominator $x - 2$ is negative and approaches $0$ ($x - 2 \to 0^-$). Dividing $1$ by arbitrarily small negative numbers yields negatively unbounded values:
 
-$$\lim_{x \to 2^-} \frac{1}{x - 2} = -\infty$$
+$$\lim_{x \to 2^-} \frac{1}{x - 2} = -\infty.$$
 
-* **Right-hand limit ($x \to 2^+$):** As $x$ approaches $2$ from the right ($x > 2$), the denominator $x - 2$ approaches $0$ through positive values ($x - 2 > 0$). With numerator $+1$, the fraction $\frac{1}{x - 2}$ becomes positive and grows without bound:
+### 2. Right-Hand Limit as $x \to 2^+$
 
-$$\lim_{x \to 2^+} \frac{1}{x - 2} = +\infty$$
+When $x$ approaches $2$ from the right ($x > 2$), the denominator $x - 2$ is positive and approaches $0$ ($x - 2 \to 0^+$). Dividing $1$ by arbitrarily small positive numbers yields positively unbounded values:
 
-### 2. Existence of the Two-Sided Limit
+$$\lim_{x \to 2^+} \frac{1}{x - 2} = +\infty.$$
 
-The two-sided limit $\lim_{x \to 2} \frac{1}{x - 2}$ **does not exist** (not even as an infinite limit in $\mathbb{R}$), for two reasons:
+### 3. Does the Two-Sided Limit Exist?
 
-1. Neither one-sided limit is a finite real number; both diverge to infinity.
-2. The left-hand limit ($-\infty$) and the right-hand limit ($+\infty$) do not agree.
+For the two-sided limit $\lim_{x \to 2} f(x)$ to exist, the left-hand and right-hand limits must agree. Here:
 
-### 3. Vertical Asymptote and Graphical Interpretation
+$$\lim_{x \to 2^-} f(x) = -\infty \neq +\infty = \lim_{x \to 2^+} f(x).$$
 
-* **Vertical asymptote:** Because at least one of the one-sided limits at $x = 2$ is $\pm \infty$, the vertical line
+Therefore, the two-sided limit **does not exist**.
 
-$$x = 2$$
+### 4. Vertical Asymptote and Sketch of the Graph
 
-is a **vertical asymptote** of the graph of $f$.
+Because the one-sided limits at $x = 2$ are infinite, the vertical line **$x = 2$** is a **vertical asymptote** of the graph of $f(x) = \frac{1}{x - 2}$. The curve approaches this line arbitrarily closely without ever touching or crossing it.
 
-* **Graphical interpretation:** Near $x = 2$, the graph splits into two opposite vertical branches hugging the line $x = 2$: as $x$ approaches $2$ from the left, the curve plunges downward toward $-\infty$; as $x$ approaches $2$ from the right, the curve shoots upward toward $+\infty$. Far from $x = 2$, the curve approaches the horizontal asymptote $y = 0$ as $x \to \pm \infty$.
+Away from $x = 2$, as $x \to \pm \infty$, we have $f(x) = \frac{1}{x - 2} \to 0$, so the line $y = 0$ (the $x$-axis) is a horizontal asymptote. Both branches of the graph are strictly decreasing:
+
+* For $x < 2$, the branch lies **below** the $x$-axis ($f(x) < 0$), approaching $y = 0$ as $x \to -\infty$ and tending toward $-\infty$ as $x \to 2^-$.
+* For $x > 2$, the branch lies **above** the $x$-axis ($f(x) > 0$), tending toward $+\infty$ as $x \to 2^+$ and approaching $y = 0$ as $x \to +\infty$.
 
 ```text
                y
-               ^           |  /
-               |           | /  (f(x) -> +inf as x -> 2+)
-               |           |/
-    -----------+-----------+-----------> x
-              /|           2
-             / |           |
-            /  |           |
- (f(x) -> -inf as x -> 2-)
+               ^       :
+               |       : |
+               |       : |
+               |       : \
+               |       :  \
+               |       :   \
+               |       :    '--..__
+  -------------+-------+-----------+------> x
+     --..__    |       :   (y = 0)
+           \   |       :
+            \  |       :
+             | |       :
+             | |       :
+               |     x = 2
+               |   (vertical
+               |   asymptote)
